@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+results_test/
+results_check/
+results_pytest/
+study_diagrams/
+.DS_Store

@@ -1,0 +1,4 @@
+agent,observation_dim,critic_state_dim,observation
+trader1,16,57,pos(2)+vel(2)+patch(9)+rel_mm(2)+tau(1)
+trader2,16,57,pos(2)+vel(2)+patch(9)+rel_mm(2)+tau(1)
+market_maker,16,57,pos(2)+vel(2)+patch(9)+rel_td(2)+tau(1)
