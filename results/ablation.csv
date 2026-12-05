@@ -1,0 +1,11 @@
+case,hazard_mean,hazard_std,ring_share_mean,ring_share_std
+random traders,0.00435,0.00011,0.23608,0.00203
+stay-put traders,0.00283,0.00008,0.23838,0.00506
+ippo traders,0.00052,0.00006,0.50318,0.00508
+ippo traders blind,0.00487,0.00010,0.19218,0.00691
+ippo self-play,0.03007,0.00075,0.43962,0.00550
+ippo traders vs blind mm,0.00145,0.00017,0.69199,0.00482
+mappo traders,0.00057,0.00005,0.50626,0.00396
+mappo traders blind,0.00485,0.00012,0.20365,0.00662
+mappo self-play,0.03048,0.00051,0.44270,0.00527
+mappo traders vs blind mm,0.00146,0.00011,0.69271,0.00503
